@@ -1,0 +1,15 @@
+{
+  "570": {
+    "success": true,
+    "data": {
+      "steam_appid": 570,
+      "name": "Dota 2",
+      "type": "game",
+      "is_free": true,
+      "release_date": {"date": "9 Jul, 2013"},
+      "developers": ["Valve"],
+      "publishers": ["Valve"],
+      "genres": [{"description": "Free to Play"}]
+    }
+  }
+}
